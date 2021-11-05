@@ -1,6 +1,8 @@
 Welcome to the Bob-Rust-Java wiki!
 
 # Configure
+[Settings](https://github.com/Bob-Rust/Bob-Rust-Java/wiki/Settings)
+
 First when you start the application you need to press `Make Fullscreen` to configure the drawing area.
 
 If the game is located on another monitor you can press `Select Monitor` to change monitor.
