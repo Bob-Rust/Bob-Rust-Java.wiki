@@ -1,5 +1,3 @@
-![](https://github.com/Bob-Rust/Bob-Rust-Java/blob/wiki/images/settings.jpg)
-
 # Generator settings
 ## Background Color
 This option changes what background the generator will draw the image on.
